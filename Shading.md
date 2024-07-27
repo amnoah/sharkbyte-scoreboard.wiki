@@ -56,6 +56,6 @@ Using shadowJar on Gradle, you should add the following relocation:
 	sharkbyte.scoreboard-> my.name.plugin.shaded.scoreboard
 ```
 
-### Step 3: Reload your dependency system
+# Step 3: Reload your dependency system
 
 Once reloaded, you should be able to use sharkbyte-scoreboard!
