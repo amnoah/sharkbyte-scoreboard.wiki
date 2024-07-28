@@ -36,7 +36,7 @@ Using the `setLine` method you can modify a specific line on the scoreboard. The
 
 The text inputted can be up to 40 characters on 1.17.2 and below, and infinite characters on 1.18 and above.
 
-Inputted a value of null will remove the line from the scoreboard.
+Inputting a value of null will remove the line from the scoreboard.
 
 ### Changing whether numbers are shown
 
