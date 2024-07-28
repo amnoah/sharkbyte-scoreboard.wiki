@@ -8,6 +8,8 @@ For information on how to shade sharkbyte-scoreboard into your project, please g
 
 For information on how to use sharkbyte-scoreboard, please go to the [Usage wiki page](https://github.com/amnoah/sharkbyte-scoreboard/wiki/Usage).
 
+For examples of how to program using sharkbyte-scoreboard, please go to the [Example wiki page](https://github.com/amnoah/sharkbyte-scoreboard/wiki/Example).
+
 ### Features
 
 - Unlimited characters on 1.18+.
