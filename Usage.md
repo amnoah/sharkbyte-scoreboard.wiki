@@ -32,7 +32,11 @@ By calling the `update` method packets will be sent to the client to update all 
 
 ### Changing a line
 
-Using the `setLine` method you can modify a specific line on the scoreboard. The scoreboard can have up to 15 lines, allowing values 0 to 14 as input for the index (0 is the top line, 14 is the bottom). The text inputted can be up to 40 characters on 1.17.2 and below, and infinite characters on 1.18 and above.
+Using the `setLine` method you can modify a specific line on the scoreboard. The scoreboard can have up to 15 lines, allowing values 0 to 14 as input for the index (0 is the top line, 14 is the bottom). 
+
+The text inputted can be up to 40 characters on 1.17.2 and below, and infinite characters on 1.18 and above.
+
+Inputted a value of null will remove the line from the scoreboard.
 
 ### Changing whether numbers are shown
 
@@ -44,4 +48,6 @@ If the value false is passed into the `setShowNumbers` method it will be replace
 
 ### Changing the title
 
-Using the `setTitle` method you can modify the title of a scoreboard. It can be up to 32 characters in 1.12.2 and below, and infinite characters in 1.13+.
+Using the `setTitle` method you can modify the title of a scoreboard. 
+
+It can be up to 32 characters in 1.12.2 and below, and infinite characters in 1.13+.
