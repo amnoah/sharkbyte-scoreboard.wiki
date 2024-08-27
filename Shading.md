@@ -29,7 +29,7 @@ Inside of your Gradle repositories add the following:
 
 Then, inside of your Gradle dependencies add the following:
 ```gradle
-	implementation 'com.github.amnoah.sharkbyte-scoreboard:core:1.0.2'
+	implementation 'com.github.amnoah.sharkbyte-scoreboard:core:1.1.0'
 ```
 
 # Step 2: Relocating the package
