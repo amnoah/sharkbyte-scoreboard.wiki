@@ -26,25 +26,27 @@ By calling the `destroy` method the scoreboard can be unregistered in the client
 
 By calling the `display` method the scoreboard will be set as the current active scoreboard for the client. IMPORTANT NOTE: Some versions will not display a scoreboard unless a line has been set on it.
 
-By calling the `update` method packets will be sent to the client to update all changed lines and/or a changed title. This should be called after usage of the `setLine`, `setShowNumbers`, and `setTitle` methods.
+By calling the `update` method packets will be sent to the client to update all changed lines and/or a changed title. This should be called after usage of the `setLeftAlignedText`, `setRightAlignedText`, and `setTitle` methods.
 
-# Updating the scoreboard
+# Modifying the scoreboard
 
-### Changing a line
+### Changing left-aligned text
 
-Using the `setLine` method you can modify a specific line on the scoreboard. The scoreboard can have up to 15 lines, allowing values 0 to 14 as input for the index (0 is the top line, 14 is the bottom). 
+Using the `setLeftAlignedText` method you can modify the left-aligned text of a specific line on the scoreboard. The scoreboard can have up to 15 lines, allowing values of 0 to 14 as input for the index (0 is the top line, 14 is the bottom).
 
-The text inputted can be up to 40 characters on 1.17.2 and below, and infinite characters on 1.18 and above.
+The text inputted can be up to 40 characters long on 1.8 - 1.17.2, and infinite characters long on 1.18+.
 
-Inputting a value of null will remove the line from the scoreboard.
+Inputting a value of null will remove all left-aligned text on that line, and if the line's right-aligned is also null it will remove the line from the scoreboard entirely.
 
-### Changing whether numbers are shown
+### Changing right-aligned text
 
-In 1.20.3 a new feature was added that allows the numbers on the side of the scoreboard to be hidden. 
+This is only a feature in 1.20.3+, it will have no effect in 1.20.2 and below.
 
-If the value true is passed into the `setShowNumbers` method the numbers will be shown.
+Using the `setRightAlignedText` method you can modify the right-aligned text of a specific line on the scoreboard. The scoreboard can have up to 15 lines, allowing values of 0 to 14 as input for the index (0 is the top line, 14 is the bottom).
 
-If the value false is passed into the `setShowNumbers` method it will be replaced with an empty string.
+The text inputted can be infinite characters long.
+
+Inputting a value of null will remove all right-aligned text on that line, and if the line's left-aligned is also null it will remove the line from the scoreboard entirely.
 
 ### Changing the title
 
