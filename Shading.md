@@ -15,7 +15,7 @@ Then, inside of your Maven dependencies add the following:
 	<dependency>
 	    <groupId>com.github.amnoah.sharkbyte-scoreboard</groupId>
 	    <artifactId>core</artifactId>
-	    <version>1.0.2</version>
+	    <version>1.1.0</version>
 	    <scope>compile</scope>
 	</dependency>
 ```
