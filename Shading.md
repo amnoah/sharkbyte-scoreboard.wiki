@@ -15,7 +15,7 @@ Then, inside of your Maven dependencies add the following:
 	<dependency>
 	    <groupId>com.github.amnoah.sharkbyte-scoreboard</groupId>
 	    <artifactId>core</artifactId>
-	    <version>6d6d450a4b</version>
+	    <version>2.0.1</version>
 	    <scope>compile</scope>
 	</dependency>
 ```
@@ -29,7 +29,7 @@ Inside of your Gradle repositories add the following:
 
 Then, inside of your Gradle dependencies add the following:
 ```gradle
-	implementation 'com.github.amnoah.sharkbyte-scoreboard:core:6d6d450a4b'
+	implementation 'com.github.amnoah.sharkbyte-scoreboard:core:2.0.1'
 ```
 
 # Step 2: Relocating the package
